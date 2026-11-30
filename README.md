@@ -13,9 +13,11 @@
     - Copper Age Backport (Fix benötigt: https://github.com/Smallinger/Copper-Age-Backport/issues/107#issuecomment-5136261563) von Smallinger
     - Create von simibubi
     - Create: Copper & Zinc von robinfrt
+    - Create: Envelope von manofkott
     - Create: Renewable Natural Blocks von S1iced_
     - Drink Beer Refill von DragonsPlus
     - Embeddium von FiniteReality
+    - Envelope von mortuusars
     - Farmer's Delight von vectorwing
     - Fzzy Config von fzzyhmstrs
     - Gabou's Libs von Gaboouu
