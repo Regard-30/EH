@@ -32,6 +32,7 @@
     - NeOculus von kaguya154
     - Ok Zoomer - It's Zoom! von EnnuiLangeweile
     - OpenFM von MichiyoRavencroft
+    - Platform von BlackGear
     - Project Atmosphere: Realistic Climate & Weather von Gaboouu
     - Psychedelic Drug Chemistry von The_Goat_
     - Sawmill von MehVahdJukaar
