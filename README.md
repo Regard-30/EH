@@ -41,6 +41,7 @@
     - Simple Voice Chat von henkelmax
     - UnionLib von Stereowalker
     - Unrestricted von LobsterJonn
+    - Vanilla Backport von BlackGear
 
 # Empfohlen
     - https://www.curseforge.com/minecraft/modpacks/extending-horizons
