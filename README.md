@@ -10,7 +10,6 @@
     - Better Cloud Shadows von evanbones
     - Better Days von wendall911
     - Blackwolf Library von 00theblackwolf00
-    - Copper Age Backport (Fix benötigt: https://github.com/Smallinger/Copper-Age-Backport/issues/107#issuecomment-5136261563) von Smallinger
     - Create von simibubi
     - Create: Copper & Zinc von robinfrt
     - Create: Envelope von manofkott
