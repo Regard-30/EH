@@ -19,6 +19,7 @@
     - Embeddium von FiniteReality
     - Envelope von mortuusars
     - Farmer's Delight von vectorwing
+    - ForgeEndertech von EnderLanky
     - Fzzy Config von fzzyhmstrs
     - Gabou's Libs von Gaboouu
     - GlitchCore von TheAdubbz
