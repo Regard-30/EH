@@ -4,6 +4,7 @@
 # Modliste:
     - [EMF] Entity Model Features [Fabric & Forge] von Traben
     - [ETF] Entity Texture Features - [Fabric & Forge] von Traben
+    - Advanced Chimneys von EnderLanky
     - Antique Atlas von Hunternif
     - AppleSkin von squeek502
     - Architectury API von shedaniel
